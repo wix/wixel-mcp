@@ -11,21 +11,35 @@
 
 <br><br>
 
-<a href="https://www.wix.com/wixel/explore/mcp"><b>Wixel MCP page</b></a> &nbsp;·&nbsp; <a href="#connect"><b>Connect</b></a> &nbsp;·&nbsp; <a href="#what-you-can-ask-for"><b>Examples</b></a> &nbsp;·&nbsp; <a href="#tools"><b>Tools</b></a> &nbsp;·&nbsp; <a href="#support-and-privacy"><b>Support</b></a>
+<a href="https://www.wix.com/wixel/explore/mcp"><b>Wixel MCP page</b></a> &nbsp;·&nbsp; <a href="#connect"><b>Connect</b></a> &nbsp;·&nbsp; <a href="#what-you-can-ask-for"><b>Examples</b></a> &nbsp;·&nbsp; <a href="#tools"><b>Tools</b></a> &nbsp;·&nbsp; <a href="#faq"><b>FAQ</b></a> &nbsp;·&nbsp; <a href="#support-and-privacy"><b>Support</b></a>
 
 </div>
 
 <br>
 
-# Wixel MCP
+# Wixel MCP: AI design in Claude, ChatGPT, Cursor and other AI apps
 
-[Wixel](https://www.wix.com/wixel) is the AI design studio by Wix. Its [Model Context Protocol](https://modelcontextprotocol.io/introduction) (MCP) server lets your AI app create images, logos and brand kits, slide decks, videos, reels and stories, ads and social posts, game art and icons, documents and invitations, and run quick image edits such as background removal, upscaling and vectorizing.
+**Wixel MCP** is the official [Model Context Protocol](https://modelcontextprotocol.io/introduction) (MCP) server for [Wixel](https://www.wix.com/wixel), the AI design studio by Wix. Add it to Claude, ChatGPT, Cursor, VS Code, Gemini or any other MCP client, and your AI app can create images, logos and brand kits, slide decks, videos, reels and stories, ads and social posts, game art and icons, documents and invitations, and run quick image edits such as background removal, upscaling and vectorizing.
 
 You describe what you want in your AI app. Wixel makes it, and you get back links to the result, files you can save, and a link to keep editing it in Wixel.
 
 <a href="https://www.wix.com/wixel/explore/mcp"><img src="assets/gallery.jpg" alt="Made with the Wixel MCP: logo concepts, a slide deck, a social post, an invitation set and a product shot" width="100%"></a>
 
-## Connect
+## Wixel MCP at a glance
+
+| | |
+| --- | --- |
+| **Server URL** | `https://mcp.wix.com/wixel` |
+| **Type** | Remote MCP server, hosted by Wix. Nothing to install or run, and no API key. |
+| **Transport** | Streamable HTTP |
+| **Sign-in** | OAuth 2.1 in the browser, with your Wixel account |
+| **Price** | Free to add. Creating uses Wixel credits, and a free account is enough to start. |
+| **Works with** | Claude, ChatGPT, Cursor, VS Code, Claude Code, Antigravity, Gemini CLI, the Gemini app, Cline, Kiro, Goose, Codex, GitHub Copilot CLI, Devin Desktop (was Windsurf), Zed, Warp, Junie, and any other MCP client that supports remote servers |
+| **MCP Registry name** | `com.wix/wixel` |
+
+<a id="connect"></a>
+
+## How to add Wixel to Claude, ChatGPT, Cursor and other AI apps
 
 The server is hosted by Wix, so there is nothing to install or run:
 
@@ -91,16 +105,18 @@ Point your agent at [wix.com/wixel/explore/llms.txt](https://www.wix.com/wixel/e
 
 ## What you can ask for
 
-- "Make a logo for a neighborhood bakery called Rise."
-- "Create a 10-slide pitch deck for my climbing gym."
-- "Make a 15-second vertical video announcing our summer sale."
-- "Make an Instagram reel that shows three ways to style this jacket."
-- "Create an ad for my coffee shop's new cold brew, for Instagram and Facebook."
-- "Design the art for my puzzle game: a hero character, five enemies and an app icon."
-- "Design an invitation for a 40th birthday party."
-- "Create a brand from my website, then make an Instagram post with it."
-- "Remove the background from these product photos."
-- "Make the logo blue" (a follow-up in the same conversation).
+| What Wixel makes | Example prompt |
+| --- | --- |
+| **Logos** | "Make a logo for a neighborhood bakery called Rise." |
+| **Slide decks and presentations** | "Create a 10-slide pitch deck for my climbing gym." |
+| **Videos** | "Make a 15-second vertical video announcing our summer sale." |
+| **Reels and stories** | "Make an Instagram reel that shows three ways to style this jacket." |
+| **Ads and social posts** | "Create an ad for my coffee shop's new cold brew, for Instagram and Facebook." |
+| **Game art and icons** | "Design the art for my puzzle game: a hero character, five enemies and an app icon." |
+| **Invitations and documents** | "Design an invitation for a 40th birthday party." |
+| **Brand kits** | "Create a brand from my website, then make an Instagram post with it." |
+| **Image edits** (background removal, upscaling, vectorizing) | "Remove the background from these product photos." |
+| **Changes to what it made** | "Make the logo blue" (a follow-up in the same conversation). |
 
 Wixel may ask a question before it starts, for example which style you prefer. Your AI app shows the question and sends your answer back.
 
@@ -124,12 +140,35 @@ Your AI app picks the tools itself. A request usually goes: send the request, ch
 | `wixel_vectorize_image`      | Turn a logo, icon or flat illustration into a vector (SVG).              |
 | `wixel_convert_image`        | Convert an image to PNG or JPEG.                                         |
 
-## Good to know
+## FAQ
 
-- **It takes time.** An image takes seconds; a deck or a video can take minutes. Your AI app checks progress and tells you where Wixel is.
-- **One conversation per project.** Follow-ups in the same conversation keep the same characters, style and assets.
-- **Your work is saved in Wixel.** Everything made through the MCP is in your Wixel account, where you can open and edit it.
-- **It makes designs, not websites.** To build or manage a Wix site from your AI app, use the [Wix MCP](https://github.com/wix/wix-mcp).
+### Is Wixel MCP free?
+
+Adding Wixel MCP to your AI app is free. Creating uses Wixel credits, and a free Wixel account is enough to start.
+
+### Which AI apps work with Wixel MCP?
+
+Claude, ChatGPT, Cursor, VS Code, Claude Code, Antigravity, Gemini CLI, the Gemini app, Cline, Kiro, Goose, Codex, GitHub Copilot CLI, Devin Desktop, Zed, Warp and Junie, with steps for each under [How to add Wixel](#connect). Any other MCP client that supports remote servers over Streamable HTTP with OAuth can add `https://mcp.wix.com/wixel`.
+
+### Do I need to install anything or get an API key?
+
+No. Wixel MCP is a remote server hosted by Wix, so there is nothing to download, build or run, and no API key. You sign in with your Wixel account in the browser.
+
+### How long does Wixel take to make something?
+
+An image takes seconds; a slide deck or a video can take minutes. Your AI app checks progress and tells you where Wixel is.
+
+### Can I change or keep editing what Wixel made?
+
+Yes. Follow-ups in the same conversation keep the same characters, style and assets, so use one conversation per project. Everything made through Wixel MCP is also saved in your Wixel account, where you can open and edit it.
+
+### Which file formats can I save?
+
+Your AI app can export what Wixel made as files, for example PNG, PDF or MP4. Vectorizing gives you an SVG, and images can be converted to PNG or JPEG.
+
+### Can Wixel MCP build a Wix website?
+
+No. Wixel MCP makes designs, not websites. It can read your website and create designs for it, such as a brand kit, social posts, ads and images that match the site. This works with any website, whether or not it is built on Wix. To build or manage a Wix site from your AI app, use the [Wix MCP](https://github.com/wix/wix-mcp).
 
 ## Troubleshooting
 

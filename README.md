@@ -142,6 +142,10 @@ Your AI app picks the tools itself. A request usually goes: send the request, ch
 - **Support:** [open an issue](https://github.com/wix/wixel-mcp/issues) in this repository, or contact [Wix Customer Care](https://support.wix.com/en/article/contacting-wix-customer-care-for-support).
 - **Privacy:** the server is run by Wix. See the [Wix Privacy Policy](https://www.wix.com/about/privacy) and [Terms of Use](https://www.wix.com/about/terms-of-use).
 
+## License
+
+The files in this repository are released under the [MIT License](LICENSE). Use of Wixel itself is covered by the [Wix Terms of Use](https://www.wix.com/about/terms-of-use).
+
 [![Wixel MCP connector](https://glama.ai/mcp/connectors/com.wix/wixel/badges/score.svg)](https://glama.ai/mcp/connectors/com.wix/wixel)
 
 ---

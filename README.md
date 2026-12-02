@@ -140,6 +140,55 @@ Your AI app picks the tools itself. A request usually goes: send the request, ch
 | `wixel_vectorize_image`      | Turn a logo, icon or flat illustration into a vector (SVG).              |
 | `wixel_convert_image`        | Convert an image to PNG or JPEG.                                         |
 
+<a id="design"></a>
+
+## Wixel Design: the design-only connector
+
+Wixel Design is a second address for the same server. It makes designs only: slide decks, documents, logos and brand kits. It does not make standalone images, video or audio, and it has no quick image edits. Use it where an AI app or a directory accepts design connectors but not media generation.
+
+| | |
+| --- | --- |
+| **Server URL** | `https://mcp.wix.com/wixel-design` |
+| **Makes** | Slide decks and presentations (with charts and diagrams), documents, logos, brand kits |
+| **Does not make** | Standalone images or image edits, video, reels, audio. For these, use the full address, `https://mcp.wix.com/wixel`. |
+| **Sign-in** | OAuth 2.1 in the browser, with your Wixel account |
+| **Price** | Free to add. Creating uses Wixel credits, and a free account is enough to start. |
+
+### How to add it
+
+In Claude: [Add Wixel Design to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Wixel&connectorUrl=https%3A%2F%2Fmcp.wix.com%2Fwixel-design), or Settings → Connectors → Add custom connector, and paste the URL. In any other MCP client, add `https://mcp.wix.com/wixel-design` as a remote server, as in [Any other MCP client](#any-other-mcp-client).
+
+### What you can ask for
+
+| What it makes | Example prompt |
+| --- | --- |
+| **Slide decks** | "Create a 5-slide pitch deck for a coffee shop launch." |
+| **Logos** | "Design a logo for a bakery called Crumb." |
+| **Documents** | "Write a one-page company profile for a small architecture studio." |
+| **Brand kits** | "Create a brand from my website, then make a deck with it." |
+| **Changes to what it made** | "Make slide 2 shorter" (a follow-up in the same conversation). |
+
+When a request is outside this, for example a photo or a video, Wixel Design says so in a sentence, makes nothing, and points to the full Wixel.
+
+### Tools
+
+| Tool | What it does | Changes data |
+| --- | --- | --- |
+| `send_wixel_message` | Send a request, a follow-up or an answer to Wixel. | Yes: starts a design in your Wixel account |
+| `get_wixel_task` | Check progress on a request until it is done. | No |
+| `get_wixel_pending_question` | Show a question Wixel asked before it continues. | No |
+| `get_wixel_asset_result` | Show what Wixel made, with links to view and edit it. | No |
+| `get_wixel_asset_files` | Export what Wixel made as files (for example PDF or PNG). | No |
+| `get_wixel_image_upload` | Let you pick images from your chat for a design to use. | Yes: uploads the images you pick |
+| `get_wixel_upload_urls` | Give upload addresses for files on your computer. | Yes: uploads the files you send |
+| `get_wixel_style_presets` | List the slide styles a deck can use. | No |
+| `list_wixel_brands` | List your brands, so a design can follow one of them. | No |
+| `get_wixel_brand` | Read one brand's details, so a design can follow it. | No |
+| `show_wixel_brand` | Show a brand in the chat. | No |
+| `create_wixel_brand` | Create a brand from your website or from a description. | Yes: creates a brand in your Wixel account |
+
+Everything it makes is saved in your Wixel account, where you can open, edit or delete it. Support and privacy are the same as for the full server: see [Support and privacy](#support-and-privacy).
+
 ## FAQ
 
 ### Is Wixel MCP free?

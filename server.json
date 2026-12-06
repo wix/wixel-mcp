@@ -3,8 +3,24 @@
   "name": "com.wix/wixel",
   "title": "Wixel by Wix",
   "description": "Create images, logos, slide decks, videos and documents with Wixel, the AI design studio by Wix",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://www.wix.com/wixel",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/wix/wixel-mcp/master/assets/wixel-icon-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/wix/wixel-mcp/master/assets/wixel-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/wix/wixel-mcp",
     "source": "github"
